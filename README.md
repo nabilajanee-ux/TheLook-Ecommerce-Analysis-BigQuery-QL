@@ -3,7 +3,7 @@
 Mini project ini dibuat sebagai bagian dari portofolio **Data Analytics Bootcamp**. Dalam studi kasus ini, saya berperan sebagai Junior Data Analyst di TheLook E-commerce yang bertugas menjawab lima pertanyaan bisnis dasar hingga *intermediate* menggunakan Google BigQuery.
 
 ## 📌 Tujuan Project
-![Project 1](Project 0.1.sql)
+[Project 1](Project%200.1.sql)
 Memahami karakteristik katalog produk, mengidentifikasi produk segmen premium, mengevaluasi variasi produk per kategori, memetakan data pelanggan dengan pesanan, serta menghitung kontribusi penjualan berdasarkan kategori produk.
 
 ## 📊 Dataset
